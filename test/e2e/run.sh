@@ -34,7 +34,7 @@ set -eu
 
 REPO=$(CDPATH='' cd -- "$(dirname -- "$0")/../.." && pwd)
 DOCKER=${DOCKER:-docker}
-IMAGE=${IMAGE:-alpine:3.24}
+IMAGE=${IMAGE:-alpine:3.25}
 FIXTURE_IMAGE=archlinux:latest
 PROPAGATIONS=${E2E_PROPAGATION:-private}
 TIMEOUT=${E2E_TIMEOUT:-1200}

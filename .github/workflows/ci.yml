@@ -111,12 +111,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        image: ['alpine:3.24', 'alpine:edge']
+        image: ['alpine:3.25', 'alpine:edge']
         propagation: [private, shared]
         build: [cover]
         include:
           # The stripped release binary, as shipped.
-          - image: 'alpine:3.24'
+          - image: 'alpine:3.25'
             propagation: shared
             build: release
     env:
